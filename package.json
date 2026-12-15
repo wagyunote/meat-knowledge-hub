@@ -10,9 +10,7 @@
     "lint": "next lint",
     "update-news": "node scripts/update-news.js",
     "update-markets": "node scripts/update-markets.js",
-    "sync-all": "npm run update-news && npm run update-markets",
-    "setup": "bash install.sh",
-    "setup:win": "install.bat"
+    "sync-all": "npm run update-news && npm run update-markets"
   },
   "keywords": [
     "meat",
