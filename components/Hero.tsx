@@ -14,7 +14,7 @@ export default function Hero() {
 
   return (
     <section id="top" className="relative min-h-[85vh] flex items-center overflow-hidden">
-      <h1 className="sr-only">肉品知識庫｜日本和牛分級、A5 BMS 與合格設施查詢</h1>
+      <h1 className="sr-only">和牛肉品知識庫｜日本和牛分級、A5 BMS 與合格設施查詢</h1>
       {/* 動態背景 */}
       <div className="absolute inset-0 bg-gradient-to-br from-cream via-[#F5EDE5] to-cream"></div>
       <div className="absolute -top-1/4 -right-1/4 w-[800px] h-[800px] bg-primary/10 rounded-full blur-3xl animate-pulse"></div>

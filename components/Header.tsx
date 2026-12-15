@@ -102,12 +102,12 @@ export default function Header() {
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10 py-4 sm:py-5">
           <div className="flex justify-between items-center">
             {/* Logo */}
-            <a href={`${basePath}/`} className="flex items-center gap-3 sm:gap-4" aria-label="肉品知識庫首頁">
+            <a href={`${basePath}/`} className="flex items-center gap-3 sm:gap-4" aria-label="和牛肉品知識庫首頁">
               <div className="w-10 h-10 sm:w-12 sm:h-12 gradient-gold rounded-xl flex items-center justify-center text-xl sm:text-2xl shadow-lg">
                 🥩
               </div>
               <div className="text-white">
-                <span className="block font-serif-tc text-lg sm:text-2xl font-bold tracking-wider">肉品知識庫</span>
+                <span className="block font-serif-tc text-lg sm:text-2xl font-bold tracking-wider">和牛肉品知識庫</span>
                 <span className="text-[10px] sm:text-xs opacity-80 tracking-[3px] hidden sm:block">MEAT KNOWLEDGE HUB</span>
               </div>
             </a>

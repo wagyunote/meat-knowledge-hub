@@ -30,7 +30,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-16 mb-10 sm:mb-12">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <h4 className="font-serif-tc text-xl sm:text-2xl mb-4">🥩 肉品知識庫</h4>
+            <h4 className="font-serif-tc text-xl sm:text-2xl mb-4">🥩 和牛肉品知識庫</h4>
             <p className="text-sm text-white/60 leading-relaxed">
               整合日本官方肉品分級標準、全國食肉市場資訊、產業動態與專業知識，為肉品產業從業人員與愛好者整理分級標準與合格設施名單，資料標明來源與更新日期。
             </p>
@@ -86,7 +86,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs text-white/50">
-            © 2026 肉品知識庫 Meat Knowledge Hub. All Rights Reserved.
+            © 2026 和牛肉品知識庫 Meat Knowledge Hub. All Rights Reserved.
           </p>
           <p className="text-xs text-white/50">
             資料僅供參考，正式規格請以官方網站為準

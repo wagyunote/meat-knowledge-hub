@@ -13,7 +13,7 @@ export default function NotFound() {
           href="/"
           className="inline-block px-8 py-3 rounded-full gradient-meat text-white font-medium shadow-lg hover:shadow-xl transition-shadow"
         >
-          回肉品知識庫首頁
+          回和牛肉品知識庫首頁
         </Link>
       </div>
     </main>
