@@ -6,6 +6,13 @@ on:
     - cron: '0 0 * * *'
   workflow_dispatch:  # 允許手動觸發
 
+  permissions:
+    contents: write
+
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -25,6 +32,7 @@ jobs:
       
     - name: Update markets data
       run: node scripts/update-markets.js
+      continue-on-error: true
       
     - name: Update news data
       run: node scripts/update-news.js
@@ -34,5 +42,5 @@ jobs:
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add data/
+        git add data/ public/data/
         git diff --staged --quiet || (git commit -m "🔄 Auto-sync data: $(date +'%Y-%m-%d %H:%M')" && git push)
