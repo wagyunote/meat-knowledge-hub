@@ -4,8 +4,8 @@ const footerLinks = {
   quickLinks: [
     { label: '我的和牛筆記', href: 'https://www.facebook.com/groups/mywagyunotes', external: true },
     { label: '靠北和牛', href: 'https://www.facebook.com/groups/damnitwagyu', external: true },
-    { label: '合格設施', href: '#facility-pdfs' },
-    { label: '分級標準', href: '#standards' },
+    { label: '合格設施', href: 'https://wagyunote.github.io/meat-knowledge-hub/#facility-pdfs' },
+    { label: '分級標準', href: 'https://wagyunote.github.io/meat-knowledge-hub/#standards' },
   ],
   sources: [
     { label: '食肉市場卸売協會', href: 'https://mmb.jmma.or.jp/' },
@@ -16,8 +16,8 @@ const footerLinks = {
     { label: '澳洲和牛協會', href: 'https://www.wagyu.org.au/' },
   ],
   about: [
-    { label: '常見問題', href: '#faq' },
-    { label: '官方資料來源', href: '#data-sources' },
+    { label: '常見問題', href: 'https://wagyunote.github.io/meat-knowledge-hub/#faq' },
+    { label: '官方資料來源', href: 'https://wagyunote.github.io/meat-knowledge-hub/#data-sources' },
     { label: '聯絡我們', href: 'https://line.me/ti/p/@273roowq' },
     { label: 'GitHub 專案', href: 'https://github.com/wagyunote/meat-knowledge-hub' },
   ],

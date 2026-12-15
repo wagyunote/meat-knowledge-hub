@@ -42,6 +42,10 @@ export default function Header() {
 
   const searchIndex = [
     { label: '屠宰手冊下載', keywords: '手冊 pdf 分切 拆解 澳洲 美國', href: '#handbooks' },
+    { label: 'A5 到底在評什麼', keywords: 'a5 jmga 步留 肉質等級 分級 神戶 松阪 近江', href: '/a5-grading/' },
+    { label: 'BMS12 一定最好吃嗎', keywords: 'bms bms12 bms8 油花分數 怎麼選', href: '/bms/' },
+    { label: '買和牛先看標籤', keywords: '標籤 個體識別番號 每公斤 價格 冷藏 冷凍 檢查', href: '/wagyu-label/' },
+    { label: '合格輸入設施查詢', keywords: '合格設施 核准 工廠 名單 日本 美國 澳洲', href: '/facilities/' },
     { label: '日本和牛分級 A5 BMS', keywords: 'a5 bms jmga 步留 肉質等級 油花 神戶 松阪 近江', href: '#standards' },
     { label: '美國牛肉分級 USDA Prime', keywords: 'usda prime choice select 安格斯', href: '#standards' },
     { label: '澳洲和牛分級 M9 M12', keywords: 'aus-meat m9 m12 澳洲和牛', href: '#standards' },
@@ -57,13 +61,21 @@ export default function Header() {
       )
     : searchIndex
 
+  const basePath = process.env.NODE_ENV === 'production' ? '/meat-knowledge-hub' : ''
+
   const scrollToSection = (href: string) => {
+    setIsMobileMenuOpen(false)
+    setIsSearchOpen(false)
+    if (href.startsWith('/')) {
+      window.location.href = `${basePath}${href}`
+      return
+    }
     const element = document.querySelector(href)
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' })
+    } else {
+      window.location.href = `${basePath}/${href}`
     }
-    setIsMobileMenuOpen(false)
-    setIsSearchOpen(false)
   }
 
   return (
@@ -88,7 +100,7 @@ export default function Header() {
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10 py-4 sm:py-5">
           <div className="flex justify-between items-center">
             {/* Logo */}
-            <a href="#top" className="flex items-center gap-3 sm:gap-4" aria-label="肉品知識庫首頁">
+            <a href={`${basePath}/`} className="flex items-center gap-3 sm:gap-4" aria-label="肉品知識庫首頁">
               <div className="w-10 h-10 sm:w-12 sm:h-12 gradient-gold rounded-xl flex items-center justify-center text-xl sm:text-2xl shadow-lg">
                 🥩
               </div>
