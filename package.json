@@ -1,7 +1,7 @@
 {
   "name": "meat-knowledge-hub",
   "version": "1.0.0",
-  "description": "整合日本官方肉品分級標準、全國食肉市場資訊、產業動態與專業知識的即時資訊平台",
+  "description": "整合日本官方肉品分級標準、全國食肉市場資訊、產業動態與專業知識的資訊平台",
   "private": true,
   "scripts": {
     "dev": "next dev",

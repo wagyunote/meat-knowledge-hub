@@ -1,6 +1,8 @@
 # 肉品知識庫 - Meat Knowledge Hub
 
-整合日本官方肉品分級標準、全國食肉市場資訊、產業動態與專業知識的即時資訊平台。
+整合日本官方肉品分級標準、全國食肉市場資訊、產業動態與專業知識的資訊平台，資料標明來源與更新日期。
+
+正式網站：https://wagyunote.github.io/meat-knowledge-hub/
 
 ## 🚀 快速開始
 
@@ -33,17 +35,11 @@ npm run update-markets
 npm run sync-all
 ```
 
-### 自動排程（推薦）
+### 自動排程
 
-使用 cron 設定自動更新：
-
-```bash
-# 每小時更新新聞
-0 * * * * cd /path/to/meat-knowledge-hub && npm run update-news
-
-# 每日更新市場資料
-0 0 * * * cd /path/to/meat-knowledge-hub && npm run update-markets
-```
+GitHub Actions（`.github/workflows/sync-data.yml`）每日台灣時間 08:00 執行一次，
+更新 `data/` 與前端讀取的 `public/data/` 後自動 commit，觸發 GitHub Pages 重新部署。
+也可以在 GitHub 的 Actions 頁面手動觸發（workflow_dispatch）。
 
 ## 📁 專案結構
 
@@ -85,7 +81,7 @@ meat-knowledge-hub/
 | 來源 | 網址 | 更新頻率 |
 |------|------|---------|
 | 日本食肉市場卸売協會 | https://mmb.jmma.or.jp/ | 每日 |
-| 食肉通信社 | https://www.shokuniku.co.jp/ | 每小時 |
+| 食肉通信社 | https://www.shokuniku.co.jp/ | 每日（RSS） |
 | JMGA 食肉格付協會 | https://www.jmga.or.jp/ | 每日 |
 | 日本家畜改良中心 | https://www.id.nlbc.go.jp/ | 每日 |
 

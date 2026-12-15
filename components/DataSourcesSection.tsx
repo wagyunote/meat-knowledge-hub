@@ -3,23 +3,23 @@
 import { motion } from 'framer-motion'
 
 const sources = [
-  { icon: '🏪', name: '食肉市場協會', status: '同步中', url: 'https://mmb.jmma.or.jp/' },
-  { icon: '📰', name: '食肉通信社', status: '同步中', url: 'https://www.shokuniku.co.jp/' },
-  { icon: '📋', name: 'JMGA 格付協會', status: '同步中', url: 'https://www.jmga.or.jp/' },
-  { icon: '🧬', name: '家畜改良中心', status: '同步中', url: 'https://www.id.nlbc.go.jp/' },
-  { icon: '🇺🇸', name: '美國肉類出口協會', status: '同步中', url: 'https://usmef.org.tw/' },
-  { icon: '🦘', name: '澳洲和牛協會', status: '同步中', url: 'https://www.wagyu.org.au/' },
+  { icon: '🏪', name: '食肉市場協會', status: '官方網站', url: 'https://mmb.jmma.or.jp/' },
+  { icon: '📰', name: '食肉通信社', status: '官方網站', url: 'https://www.shokuniku.co.jp/' },
+  { icon: '📋', name: 'JMGA 格付協會', status: '官方網站', url: 'https://www.jmga.or.jp/' },
+  { icon: '🧬', name: '家畜改良中心', status: '官方網站', url: 'https://www.id.nlbc.go.jp/' },
+  { icon: '🇺🇸', name: '美國肉類出口協會', status: '官方網站', url: 'https://usmef.org.tw/' },
+  { icon: '🦘', name: '澳洲和牛協會', status: '官方網站', url: 'https://www.wagyu.org.au/' },
 ]
 
 export default function DataSourcesSection() {
   return (
-    <section className="bg-gradient-to-br from-charcoal to-[#1a1a1a] rounded-2xl sm:rounded-3xl p-6 sm:p-12 mb-16 sm:mb-20">
+    <section id="data-sources" className="bg-gradient-to-br from-charcoal to-[#1a1a1a] rounded-2xl sm:rounded-3xl p-6 sm:p-12 mb-16 sm:mb-20">
       <div className="text-center mb-8 sm:mb-10">
-        <h3 className="font-serif-tc text-2xl sm:text-3xl text-white mb-2">🔄 即時同步資料來源</h3>
-        <p className="text-white/60 text-sm">本平台自動同步以下官方網站最新資訊</p>
+        <h3 className="font-serif-tc text-2xl sm:text-3xl text-white mb-2">🔄 官方資料來源</h3>
+        <p className="text-white/60 text-sm">本站參考以下官方網站整理資料，實際資訊以官方公告為準</p>
       </div>
 
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-7 gap-4 sm:gap-5">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 sm:gap-5">
         {sources.map((source, index) => (
           <motion.a
             key={source.name}

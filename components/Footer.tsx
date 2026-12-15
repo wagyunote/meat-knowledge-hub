@@ -4,7 +4,7 @@ const footerLinks = {
   quickLinks: [
     { label: '我的和牛筆記', href: 'https://www.facebook.com/groups/mywagyunotes', external: true },
     { label: '靠北和牛', href: 'https://www.facebook.com/groups/damnitwagyu', external: true },
-    { label: '市場資訊', href: '#markets' },
+    { label: '合格設施', href: '#facility-pdfs' },
     { label: '分級標準', href: '#standards' },
   ],
   sources: [
@@ -16,10 +16,10 @@ const footerLinks = {
     { label: '澳洲和牛協會', href: 'https://www.wagyu.org.au/' },
   ],
   about: [
-    { label: '平台介紹', href: '#' },
-    { label: '使用說明', href: '#' },
+    { label: '常見問題', href: '#faq' },
+    { label: '官方資料來源', href: '#data-sources' },
     { label: '聯絡我們', href: 'https://line.me/ti/p/@273roowq' },
-    { label: '隱私政策', href: '#' },
+    { label: 'GitHub 專案', href: 'https://github.com/wagyunote/meat-knowledge-hub' },
   ],
 }
 
@@ -32,7 +32,7 @@ export default function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <h4 className="font-serif-tc text-xl sm:text-2xl mb-4">🥩 肉品知識庫</h4>
             <p className="text-sm text-white/60 leading-relaxed">
-              整合日本官方肉品分級標準、全國食肉市場資訊、產業動態與專業知識，為肉品產業從業人員與愛好者提供即時、準確的資訊平台。
+              整合日本官方肉品分級標準、全國食肉市場資訊、產業動態與專業知識，為肉品產業從業人員與愛好者整理分級標準與合格設施名單，資料標明來源與更新日期。
             </p>
           </div>
 
@@ -70,7 +70,11 @@ export default function Footer() {
             <ul className="space-y-3">
               {footerLinks.about.map((link) => (
                 <li key={link.label}>
-                  <a href={link.href} className="text-sm text-white/60 hover:text-secondary transition-colors">
+                  <a
+                    href={link.href}
+                    {...(link.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                    className="text-sm text-white/60 hover:text-secondary transition-colors"
+                  >
                     {link.label}
                   </a>
                 </li>

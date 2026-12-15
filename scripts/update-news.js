@@ -74,6 +74,13 @@ async function updateNews() {
     }
     
     fs.writeFileSync(outputPath, JSON.stringify(data, null, 2), 'utf-8')
+
+    // 前端讀取 public/data/，同步寫入避免網站資料停留在舊版
+    const publicDataDir = path.join(__dirname, '..', 'public', 'data')
+    if (!fs.existsSync(publicDataDir)) {
+      fs.mkdirSync(publicDataDir, { recursive: true })
+    }
+    fs.writeFileSync(path.join(publicDataDir, path.basename(outputPath)), JSON.stringify(data, null, 2), 'utf-8')
     
     console.log(`\n✓ News updated successfully!`)
     console.log(`  Total items: ${news.length}`)

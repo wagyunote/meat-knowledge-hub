@@ -7,7 +7,9 @@ import { motion, AnimatePresence } from 'framer-motion'
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
-  const [lastUpdate, setLastUpdate] = useState('')
+  const [lastUpdate, setLastUpdate] = useState('載入中')
+  const [isSearchOpen, setIsSearchOpen] = useState(false)
+  const [searchQuery, setSearchQuery] = useState('')
 
   useEffect(() => {
     const handleScroll = () => {
@@ -25,19 +27,35 @@ export default function Header() {
           setLastUpdate(`${d.getFullYear()}/${String(d.getMonth()+1).padStart(2,'0')}/${String(d.getDate()).padStart(2,'0')} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`)
         }
       })
-      .catch(() => setLastUpdate('2026/04/14 23:00'))
+      .catch(() => setLastUpdate('暫無資料'))
     
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
   const navItems = [
     { label: '屠宰手冊', href: '#handbooks' },
-    { label: '日本牛肉設施', href: '#markets' },
     { label: '分級標準', href: '#standards' },
-    { label: '美國牛肉設施', href: '#us-facilities' },
+    { label: '合格設施', href: '#facility-pdfs' },
     { label: '常見問題', href: '#faq' },
-    { label: '澳洲工廠', href: '#au-factories' },
+    { label: '資料來源', href: '#data-sources' },
   ]
+
+  const searchIndex = [
+    { label: '屠宰手冊下載', keywords: '手冊 pdf 分切 拆解 澳洲 美國', href: '#handbooks' },
+    { label: '日本和牛分級 A5 BMS', keywords: 'a5 bms jmga 步留 肉質等級 油花 神戶 松阪 近江', href: '#standards' },
+    { label: '美國牛肉分級 USDA Prime', keywords: 'usda prime choice select 安格斯', href: '#standards' },
+    { label: '澳洲和牛分級 M9 M12', keywords: 'aus-meat m9 m12 澳洲和牛', href: '#standards' },
+    { label: '日本牛肉核准輸入設施', keywords: '日本 工廠 設施 核准 輸入 名單', href: '#facility-pdfs' },
+    { label: '美國牛肉屠宰設施', keywords: '美國 usda 屠宰 設施 ev program 名單', href: '#facility-pdfs' },
+    { label: '澳洲肉品工廠名單', keywords: '澳洲 工廠 核准 名單', href: '#facility-pdfs' },
+    { label: '常見問題 Q&A', keywords: 'faq 血統 f1 f4 cab cl 熟度 穀飼 草飼 真空包裝', href: '#faq' },
+    { label: '官方資料來源', keywords: '食肉市場 jmga 食肉通信社 家畜改良中心', href: '#data-sources' },
+  ]
+  const searchResults = searchQuery.trim()
+    ? searchIndex.filter((item) =>
+        `${item.label} ${item.keywords}`.toLowerCase().includes(searchQuery.trim().toLowerCase())
+      )
+    : searchIndex
 
   const scrollToSection = (href: string) => {
     const element = document.querySelector(href)
@@ -45,6 +63,7 @@ export default function Header() {
       element.scrollIntoView({ behavior: 'smooth' })
     }
     setIsMobileMenuOpen(false)
+    setIsSearchOpen(false)
   }
 
   return (
@@ -56,7 +75,7 @@ export default function Header() {
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10 py-2 flex justify-between items-center text-xs text-white/85">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse-dot"></span>
-            <span>即時同步更新中 · 最後更新：{lastUpdate}</span>
+            <span>資料最後更新：{lastUpdate}</span>
           </div>
           <div className="hidden sm:block">
             資料來源：日本食肉市場卸売協會 · 食肉通信社 · JMGA · 日本家畜改良中心
@@ -69,12 +88,12 @@ export default function Header() {
         <div className="max-w-[1400px] mx-auto px-6 sm:px-10 py-4 sm:py-5">
           <div className="flex justify-between items-center">
             {/* Logo */}
-            <a href="#" className="flex items-center gap-3 sm:gap-4">
+            <a href="#top" className="flex items-center gap-3 sm:gap-4" aria-label="肉品知識庫首頁">
               <div className="w-10 h-10 sm:w-12 sm:h-12 gradient-gold rounded-xl flex items-center justify-center text-xl sm:text-2xl shadow-lg">
                 🥩
               </div>
               <div className="text-white">
-                <h1 className="font-serif-tc text-lg sm:text-2xl font-bold tracking-wider">肉品知識庫</h1>
+                <span className="block font-serif-tc text-lg sm:text-2xl font-bold tracking-wider">肉品知識庫</span>
                 <span className="text-[10px] sm:text-xs opacity-80 tracking-[3px] hidden sm:block">MEAT KNOWLEDGE HUB</span>
               </div>
             </a>
@@ -98,16 +117,29 @@ export default function Header() {
 
             {/* Actions */}
             <div className="flex items-center gap-2 sm:gap-3">
-              <button className="hidden sm:flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-2.5 rounded-full border border-white/40 text-white text-sm font-medium hover:bg-white/10 transition-all">
+              <button
+                type="button"
+                onClick={() => setIsSearchOpen((open) => !open)}
+                aria-expanded={isSearchOpen}
+                className="hidden sm:flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-2.5 rounded-full border border-white/40 text-white text-sm font-medium hover:bg-white/10 transition-all"
+              >
                 <Search size={16} />
                 <span className="hidden md:inline">搜尋</span>
               </button>
-              <button className="flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-2.5 rounded-full gradient-gold text-charcoal text-sm font-medium hover:shadow-lg hover:-translate-y-0.5 transition-all">
-                訂閱更新
-              </button>
+              <a
+                href="https://www.facebook.com/groups/damnitwagyu"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-2.5 rounded-full gradient-gold text-charcoal text-sm font-medium hover:shadow-lg hover:-translate-y-0.5 transition-all"
+              >
+                加入靠北和牛
+              </a>
               
               {/* Mobile Menu Button */}
               <button
+                type="button"
+                aria-label="開啟或關閉選單"
+                aria-expanded={isMobileMenuOpen}
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 className="lg:hidden p-2 text-white"
               >
@@ -117,6 +149,47 @@ export default function Header() {
           </div>
         </div>
       </div>
+
+      {/* Search Panel */}
+      <AnimatePresence>
+        {isSearchOpen && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: 'auto' }}
+            exit={{ opacity: 0, height: 0 }}
+            className="gradient-meat border-t border-white/20"
+          >
+            <div className="max-w-[1400px] mx-auto px-6 sm:px-10 py-4">
+              <input
+                type="search"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="搜尋：A5、BMS、日本設施、澳洲工廠、常見問題…"
+                aria-label="站內搜尋"
+                autoFocus
+                className="w-full rounded-full px-5 py-3 text-sm text-charcoal outline-none focus:ring-2 focus:ring-secondary"
+              />
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {searchResults.length > 0 ? (
+                  searchResults.map((item) => (
+                    <li key={item.label}>
+                      <button
+                        type="button"
+                        onClick={() => scrollToSection(item.href)}
+                        className="px-4 py-2 rounded-full bg-white/10 border border-white/25 text-white text-sm hover:bg-white/20 transition-colors"
+                      >
+                        {item.label}
+                      </button>
+                    </li>
+                  ))
+                ) : (
+                  <li className="text-white/80 text-sm py-2">找不到相關內容，換個關鍵字試試。</li>
+                )}
+              </ul>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       {/* Mobile Menu */}
       <AnimatePresence>

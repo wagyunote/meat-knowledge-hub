@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { motion } from 'framer-motion'
 import { ChevronDown, Beef, Award, Globe2, TrendingUp } from 'lucide-react'
@@ -6,14 +6,15 @@ import { ChevronDown, Beef, Award, Globe2, TrendingUp } from 'lucide-react'
 export default function Hero() {
   const features = [
     { icon: Award, label: '官方認證', desc: '日本 JMGA 標準', color: 'from-red-500 to-red-600' },
-    { icon: Globe2, label: '全球設施', desc: '150+ 合格工廠', color: 'from-amber-500 to-amber-600' },
-    { icon: TrendingUp, label: '即時更新', desc: '每小時同步', color: 'from-green-500 to-green-600' },
+    { icon: Globe2, label: '合格設施', desc: '171 間核准工廠名單', color: 'from-amber-500 to-amber-600' },
+    { icon: TrendingUp, label: '資料查證', desc: '標明來源與更新日期', color: 'from-green-500 to-green-600' },
   ]
 
   const grades = ['A5', 'A4', 'A3', 'B5', 'B4']
 
   return (
-    <section className="relative min-h-[85vh] flex items-center overflow-hidden">
+    <section id="top" className="relative min-h-[85vh] flex items-center overflow-hidden">
+      <h1 className="sr-only">肉品知識庫｜日本和牛分級、A5 BMS 與合格設施查詢</h1>
       {/* 動態背景 */}
       <div className="absolute inset-0 bg-gradient-to-br from-cream via-[#F5EDE5] to-cream"></div>
       <div className="absolute -top-1/4 -right-1/4 w-[800px] h-[800px] bg-primary/10 rounded-full blur-3xl animate-pulse"></div>
@@ -51,7 +52,8 @@ export default function Hero() {
                 <iframe
                   className="absolute top-0 left-0 w-full h-full"
                   src="https://www.youtube.com/embed/_a29l6b3qMg"
-                  title="和牛高效分切技巧"
+                  title="和牛高效分切技巧完整版影片"
+                  loading="lazy"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   allowFullScreen
                 />
@@ -114,7 +116,7 @@ export default function Hero() {
             >
               <div className="flex justify-around text-center">
                 <div>
-                  <div className="font-serif-tc text-3xl sm:text-4xl font-bold text-primary">151</div>
+                  <div className="font-serif-tc text-3xl sm:text-4xl font-bold text-primary">171</div>
                   <div className="text-xs text-warm-gray mt-1">合格設施</div>
                 </div>
                 <div className="w-px bg-primary/20"></div>
@@ -124,8 +126,8 @@ export default function Hero() {
                 </div>
                 <div className="w-px bg-primary/20"></div>
                 <div>
-                  <div className="font-serif-tc text-3xl sm:text-4xl font-bold text-primary">24h</div>
-                  <div className="text-xs text-warm-gray mt-1">自動更新</div>
+                  <div className="font-serif-tc text-3xl sm:text-4xl font-bold text-primary">10</div>
+                  <div className="text-xs text-warm-gray mt-1">常見問題</div>
                 </div>
               </div>
             </motion.div>
@@ -146,7 +148,7 @@ export default function Hero() {
                 查看分級標準
               </motion.a>
               <motion.a
-                href="#markets"
+                href="#facility-pdfs"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 className="flex-1 px-6 py-3 rounded-full bg-white text-primary font-medium text-center shadow-md hover:shadow-lg transition-shadow border border-primary/20"

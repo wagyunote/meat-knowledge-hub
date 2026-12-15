@@ -59,8 +59,13 @@ export default function StandardsSection() {
           肉品分級標準
           <span className="absolute bottom-0 left-0 w-14 sm:w-16 h-1 gradient-meat rounded-full"></span>
         </h2>
-        <a href="#" className="text-primary text-sm font-medium flex items-center gap-1 hover:gap-2 transition-all">
-          詳細說明 <ArrowRight size={16} />
+        <a
+          href="https://www.jmga.or.jp/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-primary text-sm font-medium flex items-center gap-1 hover:gap-2 transition-all"
+        >
+          JMGA 官方標準 <ArrowRight size={16} />
         </a>
       </div>
 

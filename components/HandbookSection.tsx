@@ -63,17 +63,14 @@ export default function HandbookSection() {
 
       <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
         {handbooks.map((book, index) => (
-          <motion.a
+          <motion.div
             key={book.file}
-            href={book.file}
-            target="_blank"
-            rel="noopener noreferrer"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: index * 0.1 }}
             whileHover={{ y: -4 }}
-            className="group block bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 shadow-card hover:shadow-card-hover transition-all"
+            className="group bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 shadow-card hover:shadow-card-hover transition-all"
           >
             {/* 圖示 */}
             <div className="flex items-start justify-between mb-4">
@@ -85,7 +82,7 @@ export default function HandbookSection() {
                   href={book.file}
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={(e) => e.stopPropagation()}
+                  aria-label={`線上觀看${book.title}`}
                   className="p-2 rounded-lg bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all"
                   title="線上觀看"
                 >
@@ -94,7 +91,7 @@ export default function HandbookSection() {
                 <a
                   href={book.file}
                   download
-                  onClick={(e) => e.stopPropagation()}
+                  aria-label={`下載${book.title}`}
                   className="p-2 rounded-lg bg-primary text-white hover:opacity-90 transition-all"
                   title="下載檔案"
                 >
@@ -118,7 +115,7 @@ export default function HandbookSection() {
               <span>·</span>
               <span>{book.pages}</span>
             </div>
-          </motion.a>
+          </motion.div>
         ))}
       </div>
 

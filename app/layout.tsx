@@ -16,10 +16,70 @@ const notoSerifTC = Noto_Serif_TC({
   display: 'swap',
 })
 
+const siteUrl = 'https://wagyunote.github.io/meat-knowledge-hub/'
+const siteTitle = '肉品知識庫｜日本和牛分級、A5 BMS 與合格設施查詢'
+const siteDescription =
+  '肉品知識庫整理日本和牛 A5 分級與 BMS 油花標準、美國 USDA 與澳洲 AUS-MEAT 分級對照、日本／美國／澳洲合格輸入設施名單、屠宰分切手冊與和牛常見問題，資料標明來源與更新日期。'
+
 export const metadata: Metadata = {
-  title: '肉品知識庫 | Meat Knowledge Hub',
-  description: '整合日本官方肉品分級標準、全國食肉市場資訊、產業動態與專業知識，為您提供即時、準確的肉品產業資訊平台',
-  keywords: '肉品, 牛肉, 和牛, 食肉市場, JMGA, 肉品分級, 產業新聞',
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: siteTitle,
+    template: '%s｜肉品知識庫 Meat Knowledge Hub',
+  },
+  description: siteDescription,
+  keywords: [
+    '日本和牛', 'A5和牛', 'BMS', '和牛分級', 'JMGA', '神戶牛', '松阪牛', '近江牛',
+    '美國牛肉分級', 'USDA Prime', '澳洲和牛', 'AUS-MEAT', '合格輸入設施',
+    '和牛標籤', '肉品知識庫', '靠北和牛', '我的和牛筆記',
+  ],
+  authors: [{ name: '肉品知識庫 Meat Knowledge Hub' }],
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    locale: 'zh_TW',
+    url: siteUrl,
+    siteName: '肉品知識庫 Meat Knowledge Hub',
+    title: siteTitle,
+    description: siteDescription,
+    images: [
+      {
+        url: `${siteUrl}premium-meat-cuts.png`,
+        alt: '肉品知識庫 Meat Knowledge Hub',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: siteTitle,
+    description: siteDescription,
+    images: [`${siteUrl}premium-meat-cuts.png`],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true },
+  },
+}
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: '肉品知識庫 Meat Knowledge Hub',
+  alternateName: 'Meat Knowledge Hub',
+  url: siteUrl,
+  inLanguage: 'zh-TW',
+  description: siteDescription,
+  publisher: {
+    '@type': 'Organization',
+    name: '肉品知識庫 Meat Knowledge Hub',
+    url: siteUrl,
+    sameAs: [
+      'https://www.facebook.com/groups/damnitwagyu',
+      'https://www.facebook.com/groups/mywagyunotes',
+      'https://github.com/wagyunote/meat-knowledge-hub',
+    ],
+  },
 }
 
 export default function RootLayout({
@@ -29,7 +89,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="zh-TW" className={`${notoSansTC.variable} ${notoSerifTC.variable}`}>
-      <body className="font-sans-tc antialiased">{children}</body>
+      <body className="font-sans-tc antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   )
 }

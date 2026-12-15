@@ -68,3 +68,10 @@
 .font-serif-tc {
   font-family: 'Noto Serif TC', serif;
 }
+
+/* Fixed header anchor offset */
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 148px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

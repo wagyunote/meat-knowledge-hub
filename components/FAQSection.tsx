@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Plus, ArrowRight } from 'lucide-react'
+import { Plus } from 'lucide-react'
 
 const faqs = [
   {
@@ -103,9 +103,6 @@ export default function FAQSection() {
           常見問題 Q&A
           <span className="absolute bottom-0 left-0 w-14 sm:w-16 h-1 gradient-meat rounded-full"></span>
         </h2>
-        <a href="#" className="text-primary text-sm font-medium flex items-center gap-1 hover:gap-2 transition-all">
-          查看全部 <ArrowRight size={16} />
-        </a>
       </div>
 
       <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-10 shadow-card">

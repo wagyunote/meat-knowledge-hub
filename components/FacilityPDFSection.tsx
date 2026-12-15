@@ -87,6 +87,7 @@ export default function FacilityPDFSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 rounded-lg bg-cream text-warm-gray hover:bg-primary hover:text-white transition-all"
+                  aria-label={`線上觀看${pdf.title}`}
                   title="線上觀看"
                 >
                   <Eye className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -95,6 +96,7 @@ export default function FacilityPDFSection() {
                   href={pdf.file}
                   download
                   className="p-2 rounded-lg bg-primary text-white hover:opacity-90 transition-all"
+                  aria-label={`下載${pdf.title}`}
                   title="下載檔案"
                 >
                   <Download className="w-4 h-4 sm:w-5 sm:h-5" />
