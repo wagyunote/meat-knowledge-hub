@@ -37,6 +37,10 @@ jobs:
     - name: Update news data
       run: node scripts/update-news.js
       continue-on-error: true
+
+      - name: Update auction prices
+      run: node scripts/update-auction.js
+      continue-on-error: true
       
     - name: Commit and push if changed
       run: |
