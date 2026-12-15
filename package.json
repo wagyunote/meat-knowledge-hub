@@ -10,6 +10,7 @@
     "lint": "next lint",
     "update-news": "node scripts/update-news.js",
     "update-markets": "node scripts/update-markets.js",
+    "update-auction": "node scripts/update-auction.js",
     "sync-all": "npm run update-news && npm run update-markets"
   },
   "keywords": [
