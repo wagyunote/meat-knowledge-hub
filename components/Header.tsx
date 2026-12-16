@@ -34,6 +34,7 @@ export default function Header() {
 
   const navItems = [
     { label: '拍賣價格', href: '/auction/' },
+    { label: '子牛價格', href: '/calf/' },
     { label: '屠宰手冊', href: '#handbooks' },
     { label: '分級標準', href: '#standards' },
     { label: '合格設施', href: '#facility-pdfs' },
@@ -43,6 +44,7 @@ export default function Header() {
 
   const searchIndex = [
     { label: '屠宰手冊下載', keywords: '手冊 pdf 分切 拆解 澳洲 美國', href: '#handbooks' },
+    { label: '日本和牛子牛價格', keywords: '子牛 素牛 家畜市場 alic 宮崎 鹿兒島 北海道 價格', href: '/calf/' },
     { label: '日本和牛拍賣價格', keywords: '拍賣 枝肉 行情 東京 大阪 神戶 福岡 a5 a4 價格', href: '/auction/' },
     { label: 'A5 到底在評什麼', keywords: 'a5 jmga 步留 肉質等級 分級 神戶 松阪 近江', href: '/a5-grading/' },
     { label: 'BMS12 一定最好吃嗎', keywords: 'bms bms12 bms8 油花分數 怎麼選', href: '/bms/' },
