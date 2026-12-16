@@ -39,11 +39,11 @@ const facilityPDFs: FacilityPDF[] = [
     title: '澳洲肉品工廠名單',
     title_en: 'Australian Meat Factories',
     file: './AU-經我國核准之澳洲肉品工廠名單-系統認證-6-Nov-2026.pdf',
-    count: 20,
+    count: 241,
     update: '2026.11.6',
     color: 'from-green-500 to-green-700',
     icon: '🇦🇺',
-    note: '經我國核准之澳洲肉品工廠（系統認證）'
+    note: '澳洲 DAFF 核准出口台灣工廠名單'
   },
 ]
 
