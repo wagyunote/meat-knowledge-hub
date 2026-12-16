@@ -35,6 +35,7 @@ export default function Header() {
   const navItems = [
     { label: '拍賣價格', href: '/auction/' },
     { label: '子牛價格', href: '/calf/' },
+    { label: '乾熟知識', href: '/dry-aged/' },
     { label: '屠宰手冊', href: '#handbooks' },
     { label: '分級標準', href: '#standards' },
     { label: '合格設施', href: '#facility-pdfs' },
@@ -48,6 +49,7 @@ export default function Header() {
     { label: '日本和牛拍賣價格', keywords: '拍賣 枝肉 行情 東京 大阪 神戶 福岡 a5 a4 價格', href: '/auction/' },
     { label: 'A5 到底在評什麼', keywords: 'a5 jmga 步留 肉質等級 分級 神戶 松阪 近江', href: '/a5-grading/' },
     { label: 'BMS12 一定最好吃嗎', keywords: 'bms bms12 bms8 油花分數 怎麼選', href: '/bms/' },
+    { label: '乾式熟成：澳洲美國日本對照', keywords: '乾熟 乾式熟成 dry aged 熟成肉 澳洲 美國 日本 天數 損耗', href: '/dry-aged/' },
     { label: '買和牛先看標籤', keywords: '標籤 個體識別番號 每公斤 價格 冷藏 冷凍 檢查', href: '/wagyu-label/' },
     { label: '合格輸入設施查詢', keywords: '合格設施 核准 工廠 名單 日本 美國 澳洲', href: '/facilities/' },
     { label: '日本和牛分級 A5 BMS', keywords: 'a5 bms jmga 步留 肉質等級 油花 神戶 松阪 近江', href: '#standards' },
