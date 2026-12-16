@@ -30,7 +30,7 @@ const facilityPDFs: FacilityPDF[] = [
     title_en: 'US Beef Slaughter Facilities',
     file: './LSOfficialListingEVProgram.pdf',
     count: 114,
-    update: '2026.4.23',
+    update: '2026.12.11',
     color: 'from-blue-500 to-blue-700',
     icon: '🇺🇸',
     note: 'USDA 官方屠宰設施列表（EV Program）'
@@ -38,9 +38,9 @@ const facilityPDFs: FacilityPDF[] = [
   {
     title: '澳洲肉品工廠名單',
     title_en: 'Australian Meat Factories',
-    file: './AU-經我國核准之澳洲肉品工廠名單-系統認證-6-Feb-2026.pdf',
+    file: './AU-經我國核准之澳洲肉品工廠名單-系統認證-6-Nov-2026.pdf',
     count: 20,
-    update: '2026.2.6',
+    update: '2026.11.6',
     color: 'from-green-500 to-green-700',
     icon: '🇦🇺',
     note: '經我國核准之澳洲肉品工廠（系統認證）'
