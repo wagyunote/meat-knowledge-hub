@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T14:05:00.000Z",
+  "updatedAt": "2026-12-16T00:31:00.378Z",
   "source": "公益社団法人 日本食肉市場卸売協会 食肉市況速報",
   "sourceUrl": "https://mmb.jmma.or.jp/report/beef_price_list/",
   "unit": "円/kg（消費税込み）",
@@ -14,6 +14,13 @@
         "high": 3488,
         "low": 2808,
         "average": 3071
+      },
+      {
+        "market": "群馬",
+        "heads": 4,
+        "high": 3240,
+        "low": 2970,
+        "average": 3080
       },
       {
         "market": "東京",
