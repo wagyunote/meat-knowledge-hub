@@ -65,6 +65,22 @@ const faqJsonLd = {
     },
     {
       '@type': 'Question',
+      name: '乾熟室的鹽牆有用嗎？',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'MLA 指引認為鹽牆主要是行銷用途。鹽能吸濕、可能降低濕度，但無法維持或控制濕度，不能單獨用來做濕度控制，鹽磚也會隨時間劣化需要更換。',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: '乾熟肉表面有黴菌還能吃嗎？',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: '要看範圍與製程紀錄。MLA 指引：在 -0.5～3°C、濕度 75–85% 下，肉上常見黴菌無法產生黴菌毒素；小範圍黴斑可修清去除，大範圍發黴應整塊丟棄並重新驗證製程。溫度達 4°C 以上，黴菌就可能產生毒素。家庭環境無法判斷，應直接丟棄。',
+      },
+    },
+    {
+      '@type': 'Question',
       name: 'A5 和牛適合乾式熟成嗎？',
       acceptedAnswer: {
         '@type': 'Answer',
@@ -266,6 +282,51 @@ export default function DryAgedPage() {
             這正是澳洲與美國原塊進口台灣後，在地熟成室加工的商業邏輯——
             但標示天數時，應該分清楚運輸濕熟與到岸乾熟各幾天。
           </p>
+
+
+          <h2 className="font-serif-tc text-2xl font-bold mt-12 mb-4">MLA 乾熟安全指引重點（2019）</h2>
+          <p className="leading-relaxed text-[#2D2D2D]/85 mb-4">
+            澳洲 Meat &amp; Livestock Australia（MLA）2019 年《乾熟肉安全生產指引》由墨爾本大學、
+            各州監管機關與業者共同制定，目的是同時顧到食品安全、食用品質與生產經濟性。
+            指引給乾熟的定義很清楚，兩個原則缺一不可：
+            一是表面形成乾殼、抑制微生物生長；二是熟成期約 21 天以上，改善嫩度與風味。
+            只放幾天、或表面沒有乾燥，都不算這份指引所說的乾熟。
+          </p>
+
+          <div className="bg-white rounded-2xl border border-[#E8E4E0] p-6 sm:p-8 mb-6">
+            <h3 className="font-serif-tc text-lg font-bold mb-3">合格乾熟製程的四個條件</h3>
+            <ul className="list-disc pl-6 space-y-2 leading-relaxed text-[#2D2D2D]/85">
+              <li><strong>進料溫度</strong>：枝肉不超過 7°C、部位肉不超過 5°C（AS 4696:2007），且須來自核准設施。</li>
+              <li><strong>熟成條件</strong>：-0.5～3°C、濕度 75–85%、風速 0.2–0.5 m/s，溫度與濕度每日監測記錄；溫度計要在接近 0°C 的使用區間校正。</li>
+              <li><strong>專用熟成室</strong>：只能存放乾熟肉，設備必須能同時控制溫度、濕度與風速。</li>
+              <li><strong>成品冷鏈</strong>：修清後成品儲存與運輸不超過 5°C；修清後的冷藏保存期約 7 天，真空包裝不一定能延長。</li>
+            </ul>
+          </div>
+
+          <h3 className="font-serif-tc text-lg font-bold mt-8 mb-3">為什麼低溫加乾殼能抑制病原菌</h3>
+          <p className="leading-relaxed text-[#2D2D2D]/85 mb-4">
+            生肉進場時本來就可能帶有沙門氏菌、病原性大腸桿菌、金黃色葡萄球菌與李斯特菌
+            （澳洲調查中，牛肉金黃色葡萄球菌檢出率約 9%、李斯特菌約 0.1%）。
+            指引的關鍵結論是：在 -0.5～3°C 加上乾燥表面，這些病原菌都無法生長到致病程度——
+            李斯特菌在低溫下能緩慢生長，但乾殼表面讓它停下來。
+            羊肉實測也顯示，0–2°C、濕度 70–80% 乾熟 33–39 天後，總菌數下降約 99%（2 個 log），大腸桿菌未檢出。
+            但指引也明說：乾熟不會消除危害，HACCP 裡真正的關鍵控制點仍然是食用前加熱。
+          </p>
+          <p className="leading-relaxed text-[#2D2D2D]/85 mb-4">
+            黴菌方面，肉上常見的青黴菌與麴菌在 -0.5～3°C 無法產生黴菌毒素；
+            溫度達到 4°C 以上，產毒才成為可能——這就是 3°C 上限不能隨便突破的原因。
+            墨爾本大學研究還發現，沒有黴菌生長也能得到乾熟的風味與口感提升，
+            所以「有黴才香」在澳洲證據下並不成立；大範圍發黴應整塊丟棄，
+            只有氣流沒吹到的小範圍黴斑可以修清去除。
+          </p>
+
+          <h3 className="font-serif-tc text-lg font-bold mt-8 mb-3">業者實務：風速、鹽牆與清潔</h3>
+          <ul className="list-disc pl-6 space-y-2 leading-relaxed text-[#2D2D2D]/85 mb-6">
+            <li><strong>風速不是越強越好</strong>：超過 0.5 m/s 只會降低售出率，不會更安全；濕度低於 75% 失重過大，高於 85% 黴菌風險上升。</li>
+            <li><strong>鹽牆主要是行銷</strong>：鹽能吸濕，但無法維持或控制濕度，不能單獨當濕度控制設備，鹽磚也會劣化需更換。</li>
+            <li><strong>熟成室清潔以乾式為主</strong>：刮除加拖地、不要用水沖（水會拉高溫濕度並產生氣膠污染產品）；黴菌孢子常累積在冷凍機組再被吹到肉上，風扇、格柵與滴水盤要定期清潔乾燥，UV 燈是輔助選項。</li>
+            <li><strong>價格定位</strong>：指引引述澳洲市場，乾熟牛肉售價通常約為同部位濕熟的兩倍；美國乾熟市場 2015 年約 104 億美元。貴不貴，要回到損耗與製程紀錄驗證。</li>
+          </ul>
 
           <h2 className="font-serif-tc text-2xl font-bold mt-12 mb-4">美國：等級與天數階梯</h2>
           <p className="leading-relaxed text-[#2D2D2D]/85 mb-4">
