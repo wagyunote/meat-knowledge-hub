@@ -19,8 +19,8 @@ const facilityPDFs: FacilityPDF[] = [
     title: '日本牛肉核准輸入設施',
     title_en: 'Japan Beef Import Facilities',
     file: './日本牛肉核准輸入設施.pdf',
-    count: 37,
-    update: '2026.3.10',
+    count: 39,
+    update: '2026.11.26',
     color: 'from-red-500 to-red-700',
     icon: '🇯🇵',
     note: '台灣輸入查驗用核准工廠名單'

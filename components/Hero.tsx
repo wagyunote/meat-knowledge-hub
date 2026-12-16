@@ -6,7 +6,7 @@ import { ChevronDown, Beef, Award, Globe2, TrendingUp } from 'lucide-react'
 export default function Hero() {
   const features = [
     { icon: Award, label: '官方認證', desc: '日本 JMGA 標準', color: 'from-red-500 to-red-600' },
-    { icon: Globe2, label: '合格設施', desc: '171 間核准工廠名單', color: 'from-amber-500 to-amber-600' },
+    { icon: Globe2, label: '合格設施', desc: '173 間核准工廠名單', color: 'from-amber-500 to-amber-600' },
     { icon: TrendingUp, label: '資料查證', desc: '標明來源與更新日期', color: 'from-green-500 to-green-600' },
   ]
 
@@ -116,7 +116,7 @@ export default function Hero() {
             >
               <div className="flex justify-around text-center">
                 <div>
-                  <div className="font-serif-tc text-3xl sm:text-4xl font-bold text-primary">171</div>
+                  <div className="font-serif-tc text-3xl sm:text-4xl font-bold text-primary">173</div>
                   <div className="text-xs text-warm-gray mt-1">合格設施</div>
                 </div>
                 <div className="w-px bg-primary/20"></div>
