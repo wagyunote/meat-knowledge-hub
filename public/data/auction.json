@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "updatedAt": "2026-12-16T01:15:00.699Z",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T04:33:21.714Z",
   "source": "公益社団法人 日本食肉市場卸売協会 食肉市況速報",
   "sourceUrl": "https://mmb.jmma.or.jp/report/beef_price_list/",
   "unit": "円/kg（消費税込み）",
@@ -10,131 +10,68 @@
     "A5": [
       {
         "market": "仙台",
-        "heads": 96,
-        "high": 3488,
-        "low": 2808,
-        "average": 3071
-      },
-      {
-        "market": "群馬",
         "heads": 4,
-        "high": 3240,
-        "low": 2970,
-        "average": 3080
-      },
-      {
-        "market": "東京",
-        "heads": 145,
-        "high": 3919,
-        "low": 2650,
-        "average": 3059
-      },
-      {
-        "market": "横浜",
-        "heads": 15,
-        "high": 3045,
-        "low": 2538,
-        "average": 2827
-      },
-      {
-        "market": "東三河",
-        "heads": 11,
-        "high": 3190,
-        "low": 2920,
-        "average": 3038
+        "high": 2920,
+        "low": 2616,
+        "average": 2774
       },
       {
         "market": "京都",
-        "heads": 5,
-        "high": 2975,
-        "low": 2975,
-        "average": 2975
+        "heads": 25,
+        "high": 3240,
+        "low": 2821,
+        "average": 2993
       },
       {
         "market": "大阪",
-        "heads": 18,
-        "high": 3347,
-        "low": 2970,
-        "average": 3171
+        "heads": 13,
+        "high": 3252,
+        "low": 2714,
+        "average": 3015
       },
       {
-        "market": "岡山",
-        "heads": 3,
-        "high": 3326,
-        "low": 3218,
-        "average": 3276
+        "market": "神戸",
+        "heads": 8,
+        "high": 4590,
+        "low": 2700,
+        "average": 3497
       },
       {
         "market": "広島",
-        "heads": 7,
-        "high": 3758,
-        "low": 3143,
-        "average": 3434
-      },
-      {
-        "market": "福岡",
-        "heads": 21,
-        "high": 3268,
-        "low": 2799,
-        "average": 3078
+        "heads": 9,
+        "high": 3434,
+        "low": 2160,
+        "average": 3099
       }
     ],
     "A4": [
       {
-        "market": "仙台",
-        "heads": 11,
-        "high": 2899,
-        "low": 2586,
-        "average": 2799
-      },
-      {
-        "market": "東京",
-        "heads": 42,
-        "high": 3033,
-        "low": 2591,
-        "average": 2766
-      },
-      {
-        "market": "横浜",
-        "heads": 4,
-        "high": 2555,
-        "low": 2484,
-        "average": 2512
-      },
-      {
         "market": "京都",
-        "heads": 9,
-        "high": 2755,
-        "low": 2700,
-        "average": 2728
+        "heads": 2,
+        "high": 2912,
+        "low": 2756,
+        "average": 2835
       },
       {
         "market": "大阪",
-        "heads": 6,
-        "high": 2889,
-        "low": 2809,
-        "average": 2852
+        "heads": 4,
+        "high": 2874,
+        "low": 2811,
+        "average": 2837
       },
       {
-        "market": "岡山",
-        "heads": 2,
-        "high": 2970,
-        "low": 2970,
-        "average": 2970
+        "market": "神戸",
+        "heads": 4,
+        "high": 4374,
+        "low": 3240,
+        "average": 3999
       },
       {
         "market": "広島",
-        "heads": 2,
-        "high": 3100,
-        "low": 2959,
-        "average": 3024
-      },
-      {
-        "market": "福岡",
-        "heads": 12,
-        "high": 3074,
-        "low": 2733,
-        "average": 2912
+        "heads": 4,
+        "high": 2992,
+        "low": 2160,
+        "average": 2716
       }
     ]
   }
