@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-20T03:31:28.827Z",
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T04:01:52.848Z",
   "source": "公益社団法人 日本食肉市場卸売協会 食肉市況速報",
   "sourceUrl": "https://mmb.jmma.or.jp/report/beef_price_list/",
   "unit": "円/kg（消費税込み）",
@@ -9,34 +9,34 @@
   "grades": {
     "A5": [
       {
-        "market": "横浜",
-        "heads": 33,
-        "high": 2867,
-        "low": 2268,
-        "average": 2597
+        "market": "京都",
+        "heads": 7,
+        "high": 3294,
+        "low": 3024,
+        "average": 3110
       },
       {
-        "market": "京都",
+        "market": "大阪",
         "heads": 5,
-        "high": 3348,
-        "low": 2754,
-        "average": 3079
+        "high": 2916,
+        "low": 2765,
+        "average": 2822
       }
     ],
     "A4": [
       {
-        "market": "横浜",
-        "heads": 7,
-        "high": 2432,
-        "low": 2297,
-        "average": 2377
+        "market": "京都",
+        "heads": 3,
+        "high": 2289,
+        "low": 2289,
+        "average": 2289
       },
       {
-        "market": "京都",
+        "market": "大阪",
         "heads": 2,
-        "high": 2592,
-        "low": 2592,
-        "average": 2592
+        "high": 2538,
+        "low": 2538,
+        "average": 2538
       }
     ]
   }

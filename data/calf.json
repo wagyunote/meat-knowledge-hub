@@ -1,13 +1,13 @@
 {
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-21",
   "month": "12月開催分",
-  "updatedAt": "2026-12-21T03:51:21.838130+00:00",
+  "updatedAt": "2026-12-22T04:01:56.452882+00:00",
   "source": "独立行政法人 農畜産業振興機構（ALIC）主要な家畜市場における子牛の取引状況（黒毛和種）（速報）",
   "sourceUrl": "https://www.alic.go.jp/operation/livestock/calf-trade.html",
   "pdfUrl": "https://www.alic.go.jp/content/001296198.pdf",
   "unit": "千円/頭（消費税込み・速報値）",
-  "weightedAverage": 911,
-  "totalTraded": 14703,
+  "weightedAverage": 906,
+  "totalTraded": 22643,
   "rows": [
     {
       "prefecture": "北海道",
@@ -43,6 +43,28 @@
       "prevDate": "11/13"
     },
     {
+      "prefecture": "岩手県",
+      "market": "岩手中央家畜市場",
+      "date": "12/16-18",
+      "price": 917,
+      "changePct": 3.5,
+      "listed": 832,
+      "traded": 830,
+      "successRate": 99.8,
+      "prevDate": "11/18-11/20"
+    },
+    {
+      "prefecture": "岩手県",
+      "market": "県南家畜市場",
+      "date": "12/15",
+      "price": 906,
+      "changePct": 0.8,
+      "listed": 413,
+      "traded": 410,
+      "successRate": 99.3,
+      "prevDate": "11/17"
+    },
+    {
       "prefecture": "宮城県",
       "market": "みやぎ総合家畜市場",
       "date": "12/8-12/10",
@@ -52,6 +74,17 @@
       "traded": 1058,
       "successRate": 100.0,
       "prevDate": "11/10-11/12"
+    },
+    {
+      "prefecture": "秋田県",
+      "market": "あきた総合家畜市場",
+      "date": "12/15",
+      "price": 920,
+      "changePct": 3.3,
+      "listed": 333,
+      "traded": 329,
+      "successRate": 98.8,
+      "prevDate": "11/17"
     },
     {
       "prefecture": "山形県",
@@ -85,6 +118,17 @@
       "traded": 584,
       "successRate": 99.8,
       "prevDate": "11/5-11/6"
+    },
+    {
+      "prefecture": "茨城県",
+      "market": "全農茨城家畜市場",
+      "date": "12/16",
+      "price": 941,
+      "changePct": 10.2,
+      "listed": 229,
+      "traded": 228,
+      "successRate": 99.6,
+      "prevDate": "11/11"
     },
     {
       "prefecture": "栃木県",
@@ -142,6 +186,61 @@
       "prevDate": "11/11"
     },
     {
+      "prefecture": "兵庫県",
+      "market": "淡路家畜市場",
+      "date": "12/18",
+      "price": 983,
+      "changePct": -2.6,
+      "listed": 321,
+      "traded": 321,
+      "successRate": 100.0,
+      "prevDate": "11/18"
+    },
+    {
+      "prefecture": "鳥取県",
+      "market": "中央家畜市場",
+      "date": "12/17",
+      "price": 867,
+      "changePct": -2.4,
+      "listed": 214,
+      "traded": 212,
+      "successRate": 99.1,
+      "prevDate": "11/19"
+    },
+    {
+      "prefecture": "島根県",
+      "market": "中央家畜市場",
+      "date": "12/16",
+      "price": 909,
+      "changePct": 6.7,
+      "listed": 231,
+      "traded": 226,
+      "successRate": 97.8,
+      "prevDate": "11/18"
+    },
+    {
+      "prefecture": "岡山県",
+      "market": "岡山総合家畜市場",
+      "date": "12/18",
+      "price": 889,
+      "changePct": -2.4,
+      "listed": 256,
+      "traded": 254,
+      "successRate": 99.2,
+      "prevDate": "11/20"
+    },
+    {
+      "prefecture": "広島県",
+      "market": "三次家畜市場",
+      "date": "12/14",
+      "price": 899,
+      "changePct": 4.3,
+      "listed": 210,
+      "traded": 209,
+      "successRate": 99.5,
+      "prevDate": "11/11"
+    },
+    {
       "prefecture": "山口県",
       "market": "山口中央家畜市場",
       "date": "12/2",
@@ -151,6 +250,17 @@
       "traded": 256,
       "successRate": 100.0,
       "prevDate": "10/21"
+    },
+    {
+      "prefecture": "徳島県",
+      "market": "畜産センター家畜市場",
+      "date": "12/16",
+      "price": 867,
+      "changePct": 5.5,
+      "listed": 81,
+      "traded": 81,
+      "successRate": 100.0,
+      "prevDate": "10/14"
     },
     {
       "prefecture": "香川県",
@@ -186,6 +296,28 @@
       "prevDate": "10/1-10/2"
     },
     {
+      "prefecture": "長崎県",
+      "market": "五島家畜市場",
+      "date": "12/14-12/15",
+      "price": 892,
+      "changePct": 4.7,
+      "listed": 550,
+      "traded": 550,
+      "successRate": 100.0,
+      "prevDate": "9/13-9/14"
+    },
+    {
+      "prefecture": "長崎県",
+      "market": "県南家畜市場",
+      "date": "12/20",
+      "price": 865,
+      "changePct": 2.4,
+      "listed": 403,
+      "traded": 401,
+      "successRate": 99.5,
+      "prevDate": "11/20"
+    },
+    {
       "prefecture": "熊本県",
       "market": "熊本県家畜市場",
       "date": "12/9-12/11",
@@ -217,6 +349,17 @@
       "traded": 369,
       "successRate": 100.0,
       "prevDate": "11/11"
+    },
+    {
+      "prefecture": "宮崎県",
+      "market": "都城地域家畜市場",
+      "date": "12/14-12/15",
+      "price": 908,
+      "changePct": 2.4,
+      "listed": 891,
+      "traded": 867,
+      "successRate": 97.3,
+      "prevDate": "11/16-11/18"
     },
     {
       "prefecture": "宮崎県",
@@ -297,6 +440,28 @@
     },
     {
       "prefecture": "鹿児島県",
+      "market": "曽於家畜市場",
+      "date": "12/17-12/19",
+      "price": 894,
+      "changePct": 1.2,
+      "listed": 1309,
+      "traded": 1122,
+      "successRate": 85.7,
+      "prevDate": "11/25-11/27"
+    },
+    {
+      "prefecture": "鹿児島県",
+      "market": "肝属中央家畜市場",
+      "date": "12/14-12/16",
+      "price": 863,
+      "changePct": 0.8,
+      "listed": 1503,
+      "traded": 1323,
+      "successRate": 88.0,
+      "prevDate": "11/18-11/20"
+    },
+    {
+      "prefecture": "鹿児島県",
       "market": "種子島中央家畜市場",
       "date": "12/12",
       "price": 890,
@@ -349,6 +514,17 @@
       "traded": 219,
       "successRate": 100.0,
       "prevDate": "11/19"
+    },
+    {
+      "prefecture": "沖縄県",
+      "market": "八重山家畜市場",
+      "date": "12/13-12/14",
+      "price": 890,
+      "changePct": 13.1,
+      "listed": 578,
+      "traded": 577,
+      "successRate": 99.8,
+      "prevDate": "11/10-11/11"
     },
     {
       "prefecture": "沖縄県",
