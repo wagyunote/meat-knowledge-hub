@@ -92,7 +92,7 @@ export default function Header() {
     }`}>
       {/* Top Bar */}
       <div className="bg-black/15 backdrop-blur-sm">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-10 py-2 flex justify-between items-center text-xs text-white/85">
+        <div className="max-w-[1600px] mx-auto px-6 sm:px-10 py-2 flex justify-between items-center text-xs text-white/85">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse-dot"></span>
             <span>資料最後更新：{lastUpdate}</span>
@@ -105,10 +105,10 @@ export default function Header() {
 
       {/* Main Header */}
       <div className="gradient-meat">
-        <div className="max-w-[1400px] mx-auto px-6 sm:px-10 py-4 sm:py-5">
+        <div className="max-w-[1600px] mx-auto px-6 sm:px-10 py-4 sm:py-5">
           <div className="flex justify-between items-center">
             {/* Logo */}
-            <a href={`${basePath}/`} className="flex items-center gap-3 sm:gap-4" aria-label="和牛肉品知識庫首頁">
+            <a href={`${basePath}/`} className="flex items-center gap-3 sm:gap-4 shrink-0" aria-label="和牛肉品知識庫首頁">
               <div className="w-10 h-10 sm:w-12 sm:h-12 gradient-gold rounded-xl flex items-center justify-center text-xl sm:text-2xl shadow-lg">
                 🥩
               </div>
@@ -120,12 +120,12 @@ export default function Header() {
 
             {/* Desktop Nav */}
             <nav className="hidden lg:block">
-              <ul className="flex gap-8 xl:gap-10">
+              <ul className="flex gap-5 xl:gap-7">
                 {navItems.map((item) => (
                   <li key={item.href}>
                     <button
                       onClick={() => scrollToSection(item.href)}
-                      className="text-white text-sm font-medium relative py-1 hover:text-secondary transition-colors group"
+                      className="text-white text-sm font-medium relative py-1 whitespace-nowrap hover:text-secondary transition-colors group"
                     >
                       {item.label}
                       <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-secondary transition-all group-hover:w-full"></span>
@@ -179,7 +179,7 @@ export default function Header() {
             exit={{ opacity: 0, height: 0 }}
             className="gradient-meat border-t border-white/20"
           >
-            <div className="max-w-[1400px] mx-auto px-6 sm:px-10 py-4">
+            <div className="max-w-[1600px] mx-auto px-6 sm:px-10 py-4">
               <input
                 type="search"
                 value={searchQuery}
@@ -220,7 +220,7 @@ export default function Header() {
             exit={{ opacity: 0, height: 0 }}
             className="lg:hidden gradient-meat border-t border-white/20"
           >
-            <nav className="max-w-[1400px] mx-auto px-6 py-4">
+            <nav className="max-w-[1600px] mx-auto px-6 py-4">
               <ul className="space-y-3">
                 {navItems.map((item) => (
                   <li key={item.href}>
