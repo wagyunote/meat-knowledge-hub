@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/facilities/`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/auction/`, changeFrequency: 'daily', priority: 0.9 },
     { url: `${base}/calf/`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${base}/dry-aged/`, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${base}/us-beef/`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${base}/au-beef/`, changeFrequency: 'weekly', priority: 0.9 },
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-22T04:11:00.175519+00:00",
+  "source": "Meat & Livestock Australia (MLA) Weekly cattle and sheep market wrap",
+  "sourceUrl": "https://www.mla.com.au/news-and-events/industry-news/18122026weekly-cattle-and-sheep-market-wrap/",
+  "unit": "澳分/公斤（¢/kg，活重 lwt 或屠體重 cwt）",
+  "yardings": 39996,
+  "rows": [
+    {
+      "indicator": "Restocker Yearling Steer Indicator",
+      "price": 623,
+      "changePct": 0.6,
+      "unit": "¢/kg lwt"
+    },
+    {
+      "indicator": "Feeder Steer Indicator",
+      "price": 535,
+      "changePct": -3.0,
+      "unit": "¢/kg lwt"
+    },
+    {
+      "indicator": "Processor Cow Indicator",
+      "price": 408,
+      "changePct": 2.0,
+      "unit": "¢/kg lwt"
+    }
+  ]
+}
