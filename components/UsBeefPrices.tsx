@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react'
 type Primal = { primal: string; choice: number; select: number }
 type Data = {
   date: string; source: string; sourceUrl: string; unit: string
-  choice: number; select: number; choiceChange: number; selectChange: number
+  choice: number; select: number; choiceChange: number | null; selectChange: number | null
   spread: number; totalLoads: number; primals: Primal[]
 }
 
@@ -25,7 +25,7 @@ export default function UsBeefPrices() {
       .catch(() => setFailed(true))
   }, [])
   if (!data) return <p className="text-sm text-[#6B6B6B]">{failed ? '美牛價格資料暫時讀不到，請稍後再試。' : '美牛價格載入中…'}</p>
-  const chg = (v: number) => `${v > 0 ? '+' : ''}${v.toFixed(2)}`
+  const chg = (v: number | null) => (v == null ? '' : `（${v > 0 ? '+' : ''}${v.toFixed(2)}）`)
   return (
     <div>
       <p className="text-sm text-[#6B6B6B] mb-4">
@@ -35,8 +35,8 @@ export default function UsBeefPrices() {
         </a>
       </p>
       <p className="mb-6 text-base leading-relaxed">
-        Choice cutout <strong className="text-[#8B2635]">{data.choice.toFixed(2)}</strong>（{chg(data.choiceChange)}）、
-        Select <strong className="text-[#8B2635]">{data.select.toFixed(2)}</strong>（{chg(data.selectChange)}），
+        Choice cutout <strong className="text-[#8B2635]">{data.choice.toFixed(2)}</strong>{chg(data.choiceChange)}、
+        Select <strong className="text-[#8B2635]">{data.select.toFixed(2)}</strong>{chg(data.selectChange)}，
         Choice/Select 價差 <strong>{data.spread.toFixed(2)}</strong> 美元/100磅，當日成交 {data.totalLoads} 車。
       </p>
       <div className="overflow-x-auto">
