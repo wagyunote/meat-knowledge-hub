@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-24T07:33:07.577100+00:00",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-28T10:38:11.958388+00:00",
   "source": "USDA Agricultural Marketing Service, National Daily Boxed Beef Cutout (LM_XB403, PM)",
   "sourceUrl": "https://www.ams.usda.gov/mnreports/ams_2453.pdf",
   "unit": "USD/cwt（美元/100磅）",
-  "choice": 360.81,
-  "select": 350.96,
+  "choice": 361.92,
+  "select": 349.18,
   "choiceChange": null,
   "selectChange": null,
-  "spread": 9.85,
-  "totalLoads": 137,
+  "spread": 12.74,
+  "totalLoads": 65,
   "primals": [
     {
       "primal": "Rib",
-      "choice": 656.72,
-      "select": 646.74
+      "choice": 681.68,
+      "select": 644.0
     },
     {
       "primal": "Chuck",
-      "choice": 313.28,
-      "select": 309.54
+      "choice": 308.15,
+      "select": 306.24
     },
     {
       "primal": "Round",
-      "choice": 279.32,
-      "select": 283.27
+      "choice": 282.47,
+      "select": 285.42
     },
     {
       "primal": "Loin",
-      "choice": 451.28,
-      "select": 417.01
+      "choice": 449.16,
+      "select": 412.8
     },
     {
       "primal": "Brisket",
-      "choice": 299.63,
-      "select": 277.83
+      "choice": 293.85,
+      "select": 277.16
     },
     {
       "primal": "Short Plate",
-      "choice": 210.32,
-      "select": 210.32
+      "choice": 210.19,
+      "select": 210.19
     },
     {
       "primal": "Flank",
-      "choice": 152.24,
-      "select": 148.63
+      "choice": 146.97,
+      "select": 147.56
     }
   ]
 }

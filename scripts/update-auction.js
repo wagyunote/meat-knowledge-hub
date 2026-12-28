@@ -91,7 +91,7 @@ function pickRadio(radios, candidates, usedNames) {
   return hit
 }
 
-function buildParams(form, gradeNumber) {
+function buildParams(form, gradeNumber, dayOverride) {
   const params = new URLSearchParams()
   for (const h of form.hidden) params.set(h.name, h.value)
 
@@ -102,7 +102,7 @@ function buildParams(form, gradeNumber) {
   const pick = (sel) => (sel.options.find((o) => o.selected) || sel.options[0]).value
   const year = pick(yearSel)
   const month = pick(monthSel)
-  const day = pick(daySel)
+  const day = dayOverride != null ? String(dayOverride) : pick(daySel)
   params.set(yearSel.name, year)
   params.set(monthSel.name, month)
   params.set(daySel.name, day)
@@ -193,28 +193,41 @@ async function main() {
 
   const grades = {}
   let date = null
-  for (const gradeNumber of [5, 4]) {
-    const { params, date: d } = buildParams(form, gradeNumber)
-    date = d
-    const html = await fetchText(
-      actionUrl,
-      {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/x-www-form-urlencoded',
-          Referer: FORM_URL,
+  // 休市日は既定日でもデータが無いため、最大7日前まで遡って直近取引日を探す
+  const baseDay = Number(buildParams(form, 5).date.split('-')[2])
+  let foundDay = null
+  for (let back = 0; back <= 7 && foundDay == null; back++) {
+    const tryDay = baseDay - back
+    if (tryDay < 1) break
+    const trial = {}
+    let ok = true
+    for (const gradeNumber of [5, 4]) {
+      const { params, date: d } = buildParams(form, gradeNumber, tryDay)
+      const html = await fetchText(
+        actionUrl,
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+            Referer: FORM_URL,
+          },
+          body: params.toString(),
         },
-        body: params.toString(),
-      },
-      cookieJar
-    )
-    const rows = parseResult(html)
-    if (rows.length === 0) {
-      throw new Error(`A${gradeNumber}: no market rows parsed for ${d}`)
+        cookieJar
+      )
+      const rows = parseResult(html)
+      if (rows.length === 0) { ok = false; break }
+      trial[`A${gradeNumber}`] = rows
+      date = d
     }
-    grades[`A${gradeNumber}`] = rows
-    console.log(`A${gradeNumber} ${d}: ${rows.length} markets`)
+    if (ok) {
+      foundDay = tryDay
+      Object.assign(grades, trial)
+      console.log(`A5 ${date}: ${grades.A5.length} markets`)
+      console.log(`A4 ${date}: ${grades.A4.length} markets`)
+    }
   }
+  if (foundDay == null) throw new Error('no market rows in last 7 days')
 
   const payload = {
     date,
