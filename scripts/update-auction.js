@@ -191,11 +191,14 @@ async function main() {
   const form = parseForm(formHtml)
   const actionUrl = new URL(form.action, FORM_URL).toString()
 
-  const grades = {}
+  let grades = {}
   let date = null
-  // 休市日は既定日でもデータが無いため、最大7日前まで遡って直近取引日を探す
+  // 休市日は既定日でもデータが無いため、最大7日前まで遡って直近取引日を探す。
+  // 年末等で当日が薄量（少市場・少頭数）の場合は、直近の「完整交易日」
+  // （A5 が4市場以上かつ50頭以上）を優先し、薄量日は備援として保持する。
   const baseDay = Number(buildParams(form, 5).date.split('-')[2])
   let foundDay = null
+  let fallback = null
   for (let back = 0; back <= 7 && foundDay == null; back++) {
     const tryDay = baseDay - back
     if (tryDay < 1) break
@@ -221,13 +224,27 @@ async function main() {
       date = d
     }
     if (ok) {
-      foundDay = tryDay
-      Object.assign(grades, trial)
-      console.log(`A5 ${date}: ${grades.A5.length} markets`)
-      console.log(`A4 ${date}: ${grades.A4.length} markets`)
+      const a5Heads = trial.A5.reduce((s, r) => s + r.heads, 0)
+      console.log(`A5 ${date}: ${trial.A5.length} markets, ${a5Heads} heads`)
+      console.log(`A4 ${date}: ${trial.A4.length} markets`)
+      if (!fallback) fallback = { date, grades: trial }
+      if (trial.A5.length >= 4 && a5Heads >= 50) {
+        foundDay = tryDay
+        grades = trial
+      } else {
+        console.log(`  -> thin day, keep scanning for a complete trading day`)
+      }
+    } else {
+      console.log(`no rows for day ${tryDay}, keep scanning`)
     }
   }
-  if (foundDay == null) throw new Error('no market rows in last 7 days')
+  if (foundDay == null) {
+    if (!fallback) throw new Error('no market rows in last 7 days')
+    // 完整日が見つからなければ直近の薄量日を使う（日付・市場数を明示する前提）
+    date = fallback.date
+    grades = fallback.grades
+    console.log(`no complete day in range; falling back to latest thin day ${date}`)
+  }
 
   const payload = {
     date,
